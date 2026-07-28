@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index html</title>
+    <link rel="stylesheet" href="../css/variable.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="../mudule-01/navbar.css">
+    <link rel="stylesheet" href="../assets/fontawesome/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+ 
+</head>
+<body>
+    <header class="navbar">
+        <div class="containar navbar_inner">
+
+            <!--Logo-->
+            <a href="index.html" class="navbar_logo" id="logo_home"> Retail<span>Global</span></a>
+
+            <!--Navigation-->
+            <nav class="navbar_nav" id="main-nav" aria-label="ເມນູຫຼັກ">
+                <a href="index.html" class="navbar_link is_active" id="nav-home">
+                    <i class="fa-solid fa-house" aria-hidden="true"></i>ໂປໂມຊັ່ນ
+                </a>
+
+                <a href="../mudule-03/product-card.html" class="navbar_link" id="nav-sale">
+                    <i class="fa-solid fa-tag" aria-hidden="true"></i>ສິນຄ້າໃໝ່
+                </a>
+                <a href="../mudule-04/trust.html" class="navbar_link" id="nav-bestseller">
+                    <i class="fa-solid fa-fire" aria-hidden="true"></i>ສີນຄ້າຂາຍດິ
+                </a>
+                <a href="../module-05/footer.html" class="navbar_link" id="nav-daily">
+                    <i class="fa-solid fa-calendar-day" aria-hidden="true"></i>ບົດລອງວັນ
+                </a>
+            </nav>
+
+            <!--Action(right)-->
+            <div class="navbar_actions">
+
+                <!--Wishlist-->
+                <a href="#" class="navbar_icon-btn" id="btn-wishlist" aria-label="ລາຍການທິ່ຖືກໃຈ">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </a>
+
+                <!--Cart-->
+                <a href="cart.html" class="navbar_icon-btn" id="btn-cart" aria-label="ກະຕ່າສິນຄ້າ">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                    <span class="navbar_badge" aria-label="3 ລາຍການ">3</span>
+                </a>
+
+                <!--User-->
+                <button class="navbar_user" id="btn-user" aria-label="ບັນຊີຂອງຂ້ອຍ">
+                    <i class="fa-regular fa-circle-user" aria-hidden="true"></i>
+                    <span>ບັນຊີ</span>
+                </button>
+
+                <!--Mobile Hamburger-->
+                <button class="navbar_hambuger" id="btn-hamburger" aria-label="ເມນູ" aria-controls="main-nav" aria-expanded="false">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+<!--33333333333333333333333333333333333333333333333333333333-->
+
+    <section class="hero" id="section-hero" aria-labelledby="hero-title">
+        <div class="container hero_inner">
+
+            <!--Left:Text-->
+            <div class="hero_content">
+                <div class="hero_badge">
+                    <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                    ໂປໂມຊັ່ນພິເສດ
+                </div>
+
+                <h1 class="hero_title" id="hero-title">
+                    ຍິນດີຕ້ອນຮັບສູ່<br />
+                    <span>RetailGlobal</span>
+                </h1>
+
+                <p class="hero_desc">
+                    ຄົ້ນພົບສິນຄ້າຄຸນນະພາບສູງທີ່ດີທີ່ສຸດ ດ້ວຍທຸກຄຸນນະພາບ ຈາກທຸກໆມຸມໂລກ ສົ່ງໃຫ້ທ່ານ ສຳລັບທຸກໄລຍະທາງ
+                </p>
+
+                <!--CTA Buttons+Stat-->
+                <div class="hero_actions">
+                    <a href="../mudule-03/product-card.html" class="btn btn--primary btn--lg" id="btn-hero-shop">
+                        <i class="fa-solid fa-bags-shopping" aria-hidden="true"></i>
+                        ຊັອບດຽວນີ້
+                    </a>
+
+                    <div class="hero_stat">
+                        <div class="hero_stat-icon">
+                            <i class="fa-solid fa-store" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <span class="label">ສິນຄ້າໃນຮ້ານ</span>
+                            <strong>ຫຼາຍກວ່າ 500,000 ລາຍ</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Secondary CTA-->
+                <a href="#section-categories" class="hero_secondary-cta" id="btn-hero-browse">
+                    <i class="fa-regular fa-compass" aria-hidden="true"></i>
+                    ເບິ່ງຂະໜາດສຸດ
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <!--Right:Image-->
+            <div class="hero_image-wrap">
+                <img
+                 src="../assets/Home/Assets/AB6AXuA2oSrpCsVsAAr2q4Ty6w-mU2EVnugVdM8qTKAsSbWaBWk0kRUETDmU.jpeg" alt="RetailGlobal ສິນຄ້າແນະນຳ"
+                 loading="eager"
+                 decoding="async"
+                /        >
+                <!-- Floating card -->
+                 <div class="hero_float-card">
+                    <i class="fa-solid fa-shield-halved" style="color: var(--color-primary); font-size: 20px;" aria-hidden="true"></i> 
+                    <div>           
+                        <span class="label">ຈ່າຍຄ່ອງ</span>           
+                        <span class="value">ສຳລັບ 500,000 ກີບ</span>         
+                    </div> 
+                </div>  
+            </div>
+
+        </div>
+    </section>
+    <script>
+        // Mobile Hamburger Toggle
+        const hamburgerBtn = document.getElementById('btn-hamburger');
+        const mainNav = document.getElementById('main-nav');
+        if(hamburgerBtn && mainNav){
+            hamburgerBtn.addEventListener('click',() => {
+                const isOpen = mainNav.classList.toggle('is-open');
+                hamburgerBtn.setAttribute('aria-expanded', isOpen);
+                hamburgerBtn.querySelector('i').className = isOpen ? 'fa-solid fa-xmark': 'fa-solid fa-bars';
+            });
+        }
+    </script>
+
+</body>
+</html>
+    

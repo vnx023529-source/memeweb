@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product_card html</title>
+    <link rel="stylesheet" href="../css/variable.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../mudule-03/product-card.css">
+    <link rel="stylesheet" href="../mudule-01/navbar.css">
+    <link rel="stylesheet" href="../assets/fontawesome/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    
+</head>
+<body>
+    <header class="navbar">
+        <div class="containar navbar_inner">
+
+            <!--Logo-->
+            <a href="index.html" class="navbar_logo" id="logo_home"> Retail<span>Global</span></a>
+
+            <!--Navigation-->
+            <nav class="navbar_nav" id="main-nav" aria-label="ເມນູຫຼັກ">
+                <a href="../mudule-02/index.html" class="navbar_link" id="nav-home">
+                    <i class="fa-solid fa-house" aria-hidden="true"></i>ໂປໂມຊັ່ນ
+                </a>
+
+                <a href="products.html" class="navbar_link is_active" id="nav-sale">
+                    <i class="fa-solid fa-tag" aria-hidden="true"></i>ສິນຄ້າໃໝ່
+                </a>
+                <a href="../mudule-04/trust.html" class="navbar_link" id="nav-bestseller">
+                    <i class="fa-solid fa-fire" aria-hidden="true"></i>ສີນຄ້າຂາຍດິ
+                </a>
+                <a href="../module-05/footer.html" class="navbar_link" id="nav-daily">
+                    <i class="fa-solid fa-calendar-day" aria-hidden="true"></i>ບົດລອງວັນ
+                </a>
+            </nav>
+
+            <!--Action(right)-->
+            <div class="navbar_actions">
+
+                <!--Wishlist-->
+                <a href="#" class="navbar_icon-btn" id="btn-wishlist" aria-label="ລາຍການທິ່ຖືກໃຈ">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </a>
+
+                <!--Cart-->
+                <a href="cart.html" class="navbar_icon-btn" id="btn-cart" aria-label="ກະຕ່າສິນຄ້າ">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                    <span class="navbar_badge" aria-label="3 ລາຍການ">3</span>
+                </a>
+
+                <!--User-->
+                <button class="navbar_user" id="btn-user" aria-label="ບັນຊີຂອງຂ້ອຍ">
+                    <i class="fa-regular fa-circle-user" aria-hidden="true"></i>
+                    <span>ບັນຊີ</span>
+                </button>
+
+                <!--Mobile Hamburger-->
+                <button class="navbar_hambuger" id="btn-hamburger" aria-label="ເມນູ" aria-controls="main-nav" aria-expanded="false">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+<!--3333333333333333333333333333333333333333333-->
+ 
+    <article class="product-card" id="product-001" style="max-width: 300px; margin: 0 auto;">
+        <div class="product-card_image-wrap">
+            <img src="../assets/Home/Assets/AB6AXuB8UZxeU6bvhgoCvbD54uRJmBPFmkbROxZwkEjGo_rrOpDI6bn0lUeC.jpeg" 
+            alt="Premium Leather Chronograph" 
+            loading="eager"
+            />
+
+            <!--Badge: ສ່ວນຫຼຸດ-->
+            <div class="product-card_badge">
+                <span class="badge badge--red">-20%</span>
+            </div>
+
+            <!--Wishlist-->
+            <button class="product-card_wishlist" aria-label="ເພິ່ມໃນລາຍການທີ່ຖືກໃຈ">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <div class="product-card_body">
+            <span class="product-card_category">ໂມງຂໍ້ມື</span>
+            <h3 class="product-card_name">Premium Leather Chronograph</h3>
+            <div class="product-card_pricing">
+                <span class="product-card_price">1,200,000₭</span>
+                <span class="product-card_price-original">1,500,000₭</span>
+            </div>
+        </div>
+
+        <div class="product-card_footer">
+            <button class="btn btn--outline" id="btn-add-001" onclick="alert('ເພີ່ມໃສ່ກະຕ່າແລ້ວ!')">
+                <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>ເພິ່ມໃສ່ກະຕ່າ
+            </button>
+        </div>
+    </article>
+    <script>
+        // Mobile Hamburger Toggle
+        const hamburgerBtn = document.getElementById('btn-hamburger');
+        const mainNav = document.getElementById('main-nav');
+        if(hamburgerBtn && mainNav){
+            hamburgerBtn.addEventListener('click',() => {
+                const isOpen = mainNav.classList.toggle('is-open');
+                hamburgerBtn.setAttribute('aria-expanded', isOpen);
+                hamburgerBtn.querySelector('i').className = isOpen ? 'fa-solid fa-xmark': 'fa-solid fa-bars';
+            });
+        }
+    </script>
+    
+</body>
+</html>

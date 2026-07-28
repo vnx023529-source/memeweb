@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>footer html</title>
+    <link rel="stylesheet" href="../css/variable.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../module-05/footer.css">
+    <link rel="stylesheet" href="../mudule-01/navbar.css">
+    <link rel="stylesheet" href="../assets/fontawesome/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <header class="navbar">
+        <div class="containar navbar_inner">
+
+            <!--Logo-->
+            <a href="index.html" class="navbar_logo" id="logo_home"> Retail<span>Global</span></a>
+
+            <!--Navigation-->
+            <nav class="navbar_nav" id="main-nav" aria-label="ເມນູຫຼັກ">
+                <a href="../mudule-02/index.html" class="navbar_link" id="nav-home">
+                    <i class="fa-solid fa-house" aria-hidden="true"></i>ໂປໂມຊັ່ນ
+                </a>
+
+                <a href="../mudule-03/product-card.html" class="navbar_link" id="nav-sale">
+                    <i class="fa-solid fa-tag" aria-hidden="true"></i>ສິນຄ້າໃໝ່
+                </a>
+                <a href="../mudule-04/trust.html" class="navbar_link" id="nav-bestseller">
+                    <i class="fa-solid fa-fire" aria-hidden="true"></i>ສີນຄ້າຂາຍດິ
+                </a>
+                <a href="footer.html" class="navbar_link is_active" id="nav-daily">
+                    <i class="fa-solid fa-calendar-day" aria-hidden="true"></i>ບົດລອງວັນ
+                </a>
+            </nav>
+
+            <!--Action(right)-->
+            <div class="navbar_actions">
+
+                <!--Wishlist-->
+                <a href="#" class="navbar_icon-btn" id="btn-wishlist" aria-label="ລາຍການທິ່ຖືກໃຈ">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </a>
+
+                <!--Cart-->
+                <a href="cart.html" class="navbar_icon-btn" id="btn-cart" aria-label="ກະຕ່າສິນຄ້າ">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                    <span class="navbar_badge" aria-label="3 ລາຍການ">3</span>
+                </a>
+
+                <!--User-->
+                <button class="navbar_user" id="btn-user" aria-label="ບັນຊີຂອງຂ້ອຍ">
+                    <i class="fa-regular fa-circle-user" aria-hidden="true"></i>
+                    <span>ບັນຊີ</span>
+                </button>
+
+                <!--Mobile Hamburger-->
+                <button class="navbar_hambuger" id="btn-hamburger" aria-label="ເມນູ" aria-controls="main-nav" aria-expanded="false">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_top">
+
+                <div class="footer_brand">
+                    <div class="footer_logo">RetailGlobal</div>
+                    <p>ສູນລວມສິນຄ້າຄຸນນະພາບທີ່ດີທີ່ສຸດໃນລາວ ຜ່ານໄລຍ້ທ່ຽວ ດ້ວຍທຸກຄຸນນະພາບ ແລະ ການບໍລິການທີ່ດີທີ່ສຸດ</p>
+
+                    <div class="footer_socials">
+                        <a href="#" class="footer_social-btn" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="footer_social-btn" aria-label="Email">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="footer_col-title">ບໍລິການລູກຄ້າ</h3>
+                    <ul class="footer_links">
+                        <li><a href="#">ສູນຊ່ວຍເຫຼືອ</a></li>
+                        <li><a href="#">ຕິດຕາມຄຳສັ່ງຊ້ຳ</a></li>
+                        <li><a href="#">ນະໂຍບາຍການຄືນ</a></li>
+                        <li><a href="#">ຕິດຕໍ່ພວກເຮົາ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer_col-title">ລິ້ງທ່ວງໄວ</h3>
+                    <ul class="footer_links">
+                        <li><a href="index.html">ໜ້າຫຼັກ</a></li>
+                        <li><a href="products.html">ສິນຄ້າທັງໝົດ</a></li>
+                        <li><a href="#">ກ່ຽວກັບເຮົາ</a></li>
+                        <li><a href="#">ຕິດຕໍ່ພວກເຮົາ</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer_bottom">
+                <p class="footer_copyright">2024 RetailGlobal Inc. ສະຫງວນລິຂະສິດ.</p>
+
+                <div class="footer_payments">
+                    <div class="footer_pay-icon" title="BCEL">BC</div>
+                    <div class="footer_pay-icon" title="LDB">LDB</div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script>
+        // Mobile Hamburger Toggle
+        const hamburgerBtn = document.getElementById('btn-hamburger');
+        const mainNav = document.getElementById('main-nav');
+        if(hamburgerBtn && mainNav){
+            hamburgerBtn.addEventListener('click',() => {
+                const isOpen = mainNav.classList.toggle('is-open');
+                hamburgerBtn.setAttribute('aria-expanded', isOpen);
+                hamburgerBtn.querySelector('i').className = isOpen ? 'fa-solid fa-xmark': 'fa-solid fa-bars';
+            });
+        }
+    </script>
+</body>
+</html>
